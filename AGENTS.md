@@ -148,6 +148,9 @@ checks. Do not merge with a red pipeline.
   as much as saved files. Plain words never mean less content, and neither does a short reply: every
   decision, constraint, trade-off and open question still has to be there, in chat as much as in a
   file. Brevity cuts filler, never facts.
+  Both style texts state each rule as the text to write, with a worked example; the words and
+  sentence shapes to remove live only in the pre-save check of `Writing Style.md`. See
+  [ADR-0035](docs/adr/0035-the-writing-standard-states-the-target-and-the-check-names-the-patterns.md).
   The `— ` separator in generated initiative-registry lines is exempt; that is `internal/registry`
   output, not prose. See the Conventions section below for where the rules live.
 - **Judgement follows the four virtues.** Wisdom (ask, do not guess), courage (say the hard thing),

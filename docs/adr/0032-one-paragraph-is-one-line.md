@@ -2,6 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-27
+- Amended by: [ADR-0035](0035-the-writing-standard-states-the-target-and-the-check-names-the-patterns.md): the shared block states each rule as the text to write, and the "One paragraph, one line" bullet is reworded.
 - Initiative: none (bundle-wide, changes the shared writing-style block and the templates the skills copy)
 
 ## Context
