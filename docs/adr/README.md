@@ -38,6 +38,7 @@ Every decision that was hard, surprising, or expensive to reverse. Newest last.
 | 0032 | [A paragraph in a generated document is one line](0032-one-paragraph-is-one-line.md) | Accepted |
 | 0033 | [A derived initiative keeps a frozen copy of its source](0033-a-derived-initiative-keeps-a-frozen-copy-of-its-source.md) | Accepted |
 | 0034 | [A review records findings and leaves the plan alone](0034-a-review-records-findings-and-leaves-the-plan-alone.md) | Accepted |
+| 0035 | [The writing standard states the target, and the check names the patterns](0035-the-writing-standard-states-the-target-and-the-check-names-the-patterns.md) | Accepted |
 
 A decision that changes an earlier one carries `Amends` or `Supersedes` in its header, and the
 earlier record points forward. Nothing here is deleted: a superseded ADR is how you find out why the

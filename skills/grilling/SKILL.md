@@ -18,32 +18,35 @@ one, and do not report one as missing.
 Every rule here governs everything you emit, chat messages exactly as much as the files you write.
 Plain English: short sentences, common words, one idea each, active voice, a named actor.
 
-- **No AI filler, anywhere.** Not "Furthermore", "In conclusion", "It is important to note", "delve",
-  "leverage", "robust", "seamless". No warm-up opener, no praise, no restating the request back, no
-  invented summary. Concrete names, numbers, and paths, never "significantly improves performance".
-- **Be direct, name the thing.** The fewest words that carry the fact. Cut empty intensifiers:
-  `honestly`, `genuinely`, `truly`, `clearly`, `obviously`. Never a metaphor or a rhetorical
-  question: a worked example with real values beats both. Every title that names work is a verb plus
-  its object: "Implement the alerter service".
-- **No long dashes.** A full stop, a comma, a colon, or brackets instead of `—` and `–`. Hyphens,
-  flags, and slugs stay. A format contract that requires `—` wins.
+- **Start with the fact.** The first sentence of a reply, a section, or a file carries a fact. Skip
+  the warm-up, the praise, the restated request, and the summary nobody asked for. Use concrete
+  names, numbers, and paths: "p99 fell from 800 ms to 120 ms".
+- **Write literally.** A person or a program does the action, with the literal verb: "I checked all
+  12 files, and the tests pass". Use the fewest words that carry the fact, and answer a question in
+  a statement. Every title that names work is a verb plus its object: "Implement the alerter
+  service".
+- **Say what a thing is.** Mention what it is not only when the reader would otherwise believe
+  exactly that. Give a reason when the reader needs it to act or to decide, in the order that reads
+  naturally: the facts and then the proposal, or the decision and then the reason.
+- **Punctuation.** Break a sentence with a full stop, a comma, a colon, or brackets. Long dashes
+  (`—`, `–`) and a hyphen with spaces around it never do that job. Hyphens inside words, flags, and
+  slugs stay. A format contract that requires `—` wins.
 - **Domain terms stay.** Provenance, idempotent, backpressure, this project's own words: define each
-  once in plain words, then use it. Simple English is about the sentence, not the term.
-- **Shape.** In chat, bullets rather than paragraphs: what you did, what you found, what comes next.
-  In files, vary sentence length and form, and draw what a picture shows better, so a document never
-  reads like a list or a form to fill in.
+  once in plain words, then use it. Simple English is about the sentence. The term stays exact.
+- **Shape.** In chat, bullets for what you did, what you found, and what comes next. In files, vary
+  sentence length and form, and draw what a picture shows better, so a document reads as prose.
 - **One paragraph, one line.** In every file and reply you write, a paragraph, a list item, or an
-  acceptance criterion is one physical line, however long. Never break a line inside a sentence to
-  fit a width: viewers wrap on their own, and a hard break shows up as a broken sentence in a ticket,
-  a chat, or a rendered page. This bundle's own instruction files are wrapped at 100 columns; do not
-  copy that into what you write. Code blocks, tables, and contract lines keep their own layout.
+  acceptance criterion is one physical line, however long. Start a new line only for a new
+  paragraph, item, heading, table row, or code line: viewers wrap on their own, and a hard break
+  shows up as a broken sentence in a ticket, a chat, or a rendered page. This bundle's own
+  instruction files are wrapped at 100 columns, and that layout stays in this repository. Code
+  blocks, tables, and contract lines keep their own layout.
 
-Nothing is dropped to save space, in a reply as much as in a file. Never leave out a rule, path,
-decision, trade-off, open question, or acceptance criterion because the answer is getting long: if it
-bears on what the reader does next, it goes in. Short means no padding, never less content. Cut filler
-words, repetition, and throat-clearing; never cut a fact. When completeness makes a reply long, let it
-be long. The full standard, with examples and a pre-save check, is
-`../grilling/references/Writing Style.md` (flat installs:
+Nothing is dropped to save space, in a reply as much as in a file. Every rule, path, decision,
+trade-off, open question, or acceptance criterion that bears on what the reader does next goes in,
+however long the answer gets. Short means no padding: cut filler words, repetition, and warm-up, and
+keep every fact. The full standard, with worked examples, the word list, the sentence shapes to
+remove, and a pre-save check, is `../grilling/references/Writing Style.md` (flat installs:
 `../arcdlc-grilling/references/Writing Style.md`).
 
 ## Judge by the four virtues
